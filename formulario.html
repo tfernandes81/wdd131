@@ -6,7 +6,7 @@
   <title>Avaliação do Produto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/formulario.css">
   <script src="js/produtos.js" defer></script>
   <script src="js/formulario.js" defer></script>
@@ -30,11 +30,11 @@
       <fieldset class="campo">
         <legend>Classificação Geral</legend>
         <div class="estrelas">
-          <label for="estrela-1"><input type="radio" id="estrela-1" name="classificacao" value="1" required><span class="estrela" aria-hidden="true">&#9733;</span><span class="num">1<span class="sr-only"> estrela</span></span></label>
-          <label for="estrela-2"><input type="radio" id="estrela-2" name="classificacao" value="2" required><span class="estrela" aria-hidden="true">&#9733;</span><span class="num">2<span class="sr-only"> estrelas</span></span></label>
-          <label for="estrela-3"><input type="radio" id="estrela-3" name="classificacao" value="3" required><span class="estrela" aria-hidden="true">&#9733;</span><span class="num">3<span class="sr-only"> estrelas</span></span></label>
-          <label for="estrela-4"><input type="radio" id="estrela-4" name="classificacao" value="4" required><span class="estrela" aria-hidden="true">&#9733;</span><span class="num">4<span class="sr-only"> estrelas</span></span></label>
-          <label for="estrela-5"><input type="radio" id="estrela-5" name="classificacao" value="5" required><span class="estrela" aria-hidden="true">&#9733;</span><span class="num">5<span class="sr-only"> estrelas</span></span></label>
+          <label for="estrela-1"><span class="estrelas-txt" aria-hidden="true">&star;</span><input type="radio" id="estrela-1" name="classificacao" value="1" required><span class="sr-only">1 estrela</span></label>
+          <label for="estrela-2"><span class="estrelas-txt" aria-hidden="true">&star;&star;</span><input type="radio" id="estrela-2" name="classificacao" value="2" required><span class="sr-only">2 estrelas</span></label>
+          <label for="estrela-3"><span class="estrelas-txt" aria-hidden="true">&star;&star;&star;</span><input type="radio" id="estrela-3" name="classificacao" value="3" required><span class="sr-only">3 estrelas</span></label>
+          <label for="estrela-4"><span class="estrelas-txt" aria-hidden="true">&star;&star;&star;&star;</span><input type="radio" id="estrela-4" name="classificacao" value="4" required><span class="sr-only">4 estrelas</span></label>
+          <label for="estrela-5"><span class="estrelas-txt" aria-hidden="true">&star;&star;&star;&star;&star;</span><input type="radio" id="estrela-5" name="classificacao" value="5" required><span class="sr-only">5 estrelas</span></label>
         </div>
       </fieldset>
 
@@ -44,7 +44,7 @@
       </div>
 
       <fieldset class="campo">
-        <legend>Quais recursos você achou úteis? <small>Marque todos que se aplicam</small></legend>
+        <legend>Quais recursos você achou úteis? <small>(Marque todos que se aplicam)</small></legend>
         <div class="opcao"><input type="checkbox" id="rec-durabilidade" name="recursos" value="Durabilidade"><label for="rec-durabilidade">Durabilidade</label></div>
         <div class="opcao"><input type="checkbox" id="rec-facilidade" name="recursos" value="Facilidade de Uso"><label for="rec-facilidade">Facilidade de Uso</label></div>
         <div class="opcao"><input type="checkbox" id="rec-desempenho" name="recursos" value="Desempenho"><label for="rec-desempenho">Desempenho</label></div>
@@ -52,12 +52,12 @@
       </fieldset>
 
       <div class="campo">
-        <label for="avaliacao-escrita">Avaliação Escrita <span class="opcional">(opcional)</span></label>
+        <label for="avaliacao-escrita">Avaliação Escrita <span class="opcional">(Opcional)</span></label>
         <textarea id="avaliacao-escrita" name="avaliacao_escrita" rows="5"></textarea>
       </div>
 
       <div class="campo">
-        <label for="nome-usuario">Seu Nome <span class="opcional">(opcional)</span></label>
+        <label for="nome-usuario">Seu Nome <span class="opcional">(Opcional)</span></label>
         <input type="text" id="nome-usuario" name="nome_usuario" autocomplete="name">
       </div>
 
