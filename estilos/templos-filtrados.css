@@ -6,6 +6,7 @@
   --texto: #1b1b1b;
   --fundo: #ffffff;
   --destaque: #1d4e75;
+  --rotulo: #1d4e75;
 }
 
 * { box-sizing: border-box; }
@@ -74,7 +75,7 @@ nav a {
   color: #fff;
   text-decoration: none;
   font-family: "Montserrat", sans-serif;
-  border-bottom: 1px solid rgba(255,255,255,.15);
+  border-bottom: 1px solid #ffffff26;
   transition: background-color .2s, color .2s;
 }
 nav a:hover { background: var(--amarelo); color: var(--azul-escuro); }
@@ -132,8 +133,6 @@ footer p { margin: .3rem 0; }
 }
 
 /* Cartões de templo (gerados via JavaScript) */
-:root { --rotulo: var(--azul); }
-
 .card {
   display: flex;
   flex-direction: column;
@@ -169,7 +168,7 @@ footer p { margin: .3rem 0; }
   min-height: 120px;
   background: #dcdcdc;
   border-radius: 0;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, .45);
+  box-shadow: 0 4px 10px #00000073;
 }
 
 nav a.ativo { background: var(--amarelo); color: var(--azul-escuro); }

@@ -74,7 +74,7 @@ nav a {
   color: #fff;
   text-decoration: none;
   font-family: "Montserrat", sans-serif;
-  border-bottom: 1px solid rgba(255,255,255,.15);
+  border-bottom: 1px solid #ffffff26;
   transition: background-color .2s, color .2s;
 }
 nav a:hover { background: var(--amarelo); color: var(--azul-escuro); }
