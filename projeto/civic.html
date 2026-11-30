@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Civic | Clássicos Honda</title>
+<meta name="description" content="As onze gerações do Honda Civic, com curiosidades e filtro por década.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="topo">
+<a class="logo" href="index.html"><img src="img/logo.svg" alt="Clássicos Honda, página inicial" width="200" height="40"></a>
+<nav aria-label="Navegação principal"><ul><li><a href="index.html">Início</a></li><li><a href="civic.html" aria-current="page">O Civic</a></li><li><a href="historia.html">História</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
+</div>
+</header>
+<main id="conteudo">
+<h1>Honda Civic: mais de 50 anos de história</h1>
+<p>O Civic foi lançado em 1972 e, desde então, passou por onze gerações. Filtre por década para ver como o carro mudou e marque suas gerações favoritas. Elas ficam salvas neste navegador.</p>
+<div class="caixa"><p>O Civic ajudou a Honda a se firmar no mercado de automóveis. Compacto, econômico e confiável, ele também deu origem a versões esportivas como Si e Type R.</p></div>
+<h2>As gerações</h2>
+<div class="filtros">
+<div class="campo"><label for="decada">Década de lançamento</label>
+<select id="decada"><option value="todas">Todas</option><option value="1970">Anos 1970</option><option value="1980">Anos 1980</option><option value="1990">Anos 1990</option><option value="2000">Anos 2000</option><option value="2010">Anos 2010</option><option value="2020">Anos 2020</option></select></div>
+<div><label><input type="checkbox" id="so-favoritos"> Mostrar só favoritas</label></div>
+</div>
+<p id="status" aria-live="polite"></p>
+<ul class="cartoes" id="lista-geracoes"></ul>
+<noscript><p>É necessário ativar o JavaScript para ver a lista de gerações.</p></noscript>
+</main>
+<footer>
+<p>© 2026 Clássicos Honda. Projeto educacional sem fins comerciais. Honda é marca de seus respectivos proprietários.</p>
+<p><a href="referencias.html">Referências</a> · <a href="planejamentodosite.html">Planejamento do site</a></p>
+</footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
