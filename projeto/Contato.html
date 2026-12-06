@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato | Clássicos Honda</title>
+<meta name="description" content="Envie sua mensagem ou sugestão.">
+<link rel="icon" href="../imagens/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../estilo/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="topo">
+<a class="logo" href="index.html"><img src="../imagens/logo.svg" alt="Clássicos Honda, página inicial" width="200" height="40"></a>
+<nav aria-label="Navegação principal"><ul><li><a href="index.html">Início</a></li><li><a href="civic.html">O Civic</a></li><li><a href="historia.html">História</a></li><li><a href="contato.html" aria-current="page">Contato</a></li></ul></nav>
+</div>
+</header>
+<main id="conteudo">
+<h1>Fale conosco</h1>
+<p>Tem uma história sobre o seu Civic ou uma sugestão? Envie sua mensagem. Como o site não tem servidor, a mensagem fica registrada apenas neste navegador.</p>
+<form id="formulario" method="post" action="#" novalidate>
+<div class="campo"><label for="nome">Nome (obrigatório)</label><input type="text" id="nome" name="nome" autocomplete="name" minlength="3" required aria-describedby="erro-nome"><span class="erro" id="erro-nome" aria-live="polite"></span></div>
+<div class="campo"><label for="email">E-mail (obrigatório)</label><input type="email" id="email" name="email" autocomplete="email" required aria-describedby="erro-email"><span class="erro" id="erro-email" aria-live="polite"></span></div>
+<div class="campo"><label for="assunto">Assunto</label><select id="assunto" name="assunto"><option>Sugestão</option><option>Dúvida</option><option>Minha história</option></select></div>
+<fieldset><legend>Como conheceu o site?</legend>
+<label><input type="radio" name="origem" value="busca" checked> Buscador</label>
+<label><input type="radio" name="origem" value="amigos"> Amigos</label>
+<label><input type="radio" name="origem" value="redes"> Redes sociais</label></fieldset>
+<div class="campo"><label for="mensagem">Mensagem (obrigatória)</label><textarea id="mensagem" name="mensagem" rows="5" minlength="10" maxlength="500" required aria-describedby="erro-mensagem"></textarea><span class="erro" id="erro-mensagem" aria-live="polite"></span></div>
+<button type="submit" class="botao">Enviar mensagem</button>
+<p id="retorno" role="status"></p>
+</form>
+</main>
+<footer>
+<p>© 2026 Clássicos Honda. Projeto educacional sem fins comerciais. Honda é marca de seus respectivos proprietários.</p>
+<p><a href="referencias.html">Referências</a> · <a href="planejamentodosite.html">Planejamento do site</a></p>
+</footer>
+<script src="../script/script.js" defer></script>
+</body>
+</html>
