@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0a">
 <title>Planejamento do site | Clássicos Honda</title>
 <meta name="description" content="Planejamento do site Clássicos Honda: nome, finalidade, cenários, cores, tipografia e wireframes.">
 <link rel="icon" href="../imagens/favicon.svg" type="image/svg+xml">
@@ -25,7 +27,7 @@
 <h2 id="s-nome">1. Nome do site</h2>
 <p><strong>Clássicos Honda</strong></p>
 <p><img src="../imagens/logo.svg" alt="Logotipo do Clássicos Honda: quadrado vermelho com a letra H" width="200" height="40"></p>
-<p>O nome junta o tema dos carros antigos com a marca que é o assunto do site. É curto, fácil de lembrar e deixa claro o que o visitante vai encontrar. O logotipo usa o vermelho da marca e a letra H, que identifica o assunto sem copiar o emblema oficial da Honda.</p>
+<p>O nome junta o tema dos carros antigos com a marca que é o assunto do site. É curto, fácil de lembrar e deixa claro o que o visitante vai encontrar. O logotipo usa o vermelho da marca, o branco gelo e a letra H, que identifica o assunto sem copiar o emblema oficial da Honda.</p>
 <p>Domínio sugerido (disponibilidade não verificada, opcional): <code>classicoshonda.com.br</code></p>
 </section>
 
@@ -47,49 +49,49 @@
 
 <section aria-labelledby="s-cores">
 <h2 id="s-cores">4. Esquema de cores</h2>
-<p>A escolha seguiu os quatro passos do guia da Hocoos: <a href="https://hocoos.com/pt/blog/o-guia-definitiva-de-cores-para-sites-escolhendo-a-paleta-perfeita-para-sua-marca-online/">O guia definitivo de cores para sites</a>.</p>
+<p>O visual se inspira no site da Honda Automóveis: fundo escuro, textos claros e vermelho como destaque. A escolha seguiu os quatro passos do guia da Hocoos: <a href="https://hocoos.com/pt/blog/o-guia-definitiva-de-cores-para-sites-escolhendo-a-paleta-perfeita-para-sua-marca-online/">O guia definitivo de cores para sites</a>.</p>
 <ol>
 <li><strong>Cor primária:</strong> o vermelho. Segundo o guia, ele transmite entusiasmo e paixão e combina com esportes, o que casa com a tradição esportiva da Honda. Também chama a atenção para os botões.</li>
-<li><strong>Cores complementares:</strong> o grafite, neutro que passa seriedade e elegância, e o rosa claro, uma versão mais clara do vermelho usada como destaque. Assim o site fica com cinco cores principais, dentro da faixa de três a cinco que o guia recomenda.</li>
-<li><strong>Fundo:</strong> a areia clara, um tom suave e neutro que não distrai do conteúdo.</li>
-<li><strong>Cor do texto:</strong> um preto suave (#222222) em vez de preto puro, para cansar menos a vista.</li>
+<li><strong>Cores complementares:</strong> o branco gelo e o rosa claro, que é uma versão mais clara do vermelho usada como destaque. O grafite serve de superfície para cartões e rodapé. Assim o site fica com cinco cores principais, dentro da faixa de três a cinco que o guia recomenda.</li>
+<li><strong>Fundo:</strong> o preto suave. O guia associa o preto à sofisticação e à elegância e diz que ele realça o conteúdo, o que combina com o tema de carros clássicos.</li>
+<li><strong>Cor do texto:</strong> um branco gelo (#f2f2f2) em vez de branco puro, seguindo o alerta do guia de que contraste total cansa a vista. O cinza claro é usado nos textos secundários.</li>
 </ol>
-<p>O guia também pede teste de acessibilidade. Por isso o contraste de cada combinação foi calculado, e todas passam do mínimo de 4,5:1 da WCAG. As três últimas cores são de apoio: branco, erro e foco.</p>
-<p><strong>Uso neste documento:</strong> esta página usa exatamente esta paleta, por meio do mesmo CSS do site. O fundo é areia, o texto é preto suave, o cabeçalho e o rodapé são grafite, os títulos h2 têm borda vermelha e as tabelas e os wireframes usam branco e grafite.</p>
+<p>O guia também pede teste de acessibilidade. Por isso o contraste de cada combinação foi calculado, e todas passam do mínimo de 4,5:1 da WCAG para texto comum. O vermelho puro sobre o preto chega a 3.4:1, valor adequado para elementos gráficos como bordas e sublinhados, mas que não é usado em texto.</p>
+<p><strong>Uso neste documento:</strong> esta página usa exatamente esta paleta, por meio do mesmo CSS do site. O fundo é preto suave, o texto é branco gelo, os cartões e as tabelas são grafite, os títulos h2 têm borda vermelha e os links são rosa claro.</p>
 <div class="tabela"><table>
 <caption>Paleta, função, uso no site e contraste</caption>
 <thead><tr><th scope="col">Amostra</th><th scope="col">Cor</th><th scope="col">Código</th><th scope="col">Função</th><th scope="col">Onde é usada</th><th scope="col">Contraste</th></tr></thead>
 <tbody>
-<tr><td><span class="amostra c-vermelho" role="img" aria-label="Amostra da cor Vermelho Honda"></span></td><th scope="row">Vermelho Honda</th><td>#cc0000</td><td>Primária</td><td>Botões, bordas dos h2, datas da linha do tempo</td><td>5.9:1</td></tr>
-<tr><td><span class="amostra c-grafite" role="img" aria-label="Amostra da cor Grafite"></span></td><th scope="row">Grafite</th><td>#1b1b1b</td><td>Secundária</td><td>Cabeçalho e rodapé</td><td>17.2:1</td></tr>
-<tr><td><span class="amostra c-rosa" role="img" aria-label="Amostra da cor Rosa claro"></span></td><th scope="row">Rosa claro</th><td>#ff6b6b</td><td>Destaque</td><td>Sublinhado do menu ativo, sobre o grafite</td><td>6.2:1</td></tr>
-<tr><td><span class="amostra c-areia" role="img" aria-label="Amostra da cor Areia clara"></span></td><th scope="row">Areia clara</th><td>#f3f1ee</td><td>Fundo</td><td>Fundo geral das páginas</td><td>14.1:1</td></tr>
-<tr><td><span class="amostra c-texto" role="img" aria-label="Amostra da cor Preto suave"></span></td><th scope="row">Preto suave</th><td>#222222</td><td>Texto</td><td>Parágrafos e demais textos</td><td>15.9:1</td></tr>
-<tr><td><span class="amostra c-branco" role="img" aria-label="Amostra da cor Branco"></span></td><th scope="row">Branco</th><td>#ffffff</td><td>Apoio</td><td>Cartões, caixas, tabelas e formulário</td><td>15.9:1</td></tr>
-<tr><td><span class="amostra c-erro" role="img" aria-label="Amostra da cor Vermelho de erro"></span></td><th scope="row">Vermelho de erro</th><td>#b00020</td><td>Apoio</td><td>Mensagens de erro do formulário</td><td>7.3:1</td></tr>
-<tr><td><span class="amostra c-foco" role="img" aria-label="Amostra da cor Azul de foco"></span></td><th scope="row">Azul de foco</th><td>#0057d9</td><td>Apoio</td><td>Contorno de foco do teclado</td><td>6.2:1</td></tr>
+<tr><td><span class="amostra c-preto" role="img" aria-label="Amostra da cor Preto suave"></span></td><th scope="row">Preto suave</th><td>#0a0a0a</td><td>Fundo</td><td>Fundo geral das páginas e do cabeçalho</td><td>17.7:1</td></tr>
+<tr><td><span class="amostra c-grafite" role="img" aria-label="Amostra da cor Grafite"></span></td><th scope="row">Grafite</th><td>#171717</td><td>Superfície</td><td>Cartões, caixas, campos, tabelas e rodapé</td><td>16.0:1</td></tr>
+<tr><td><span class="amostra c-branco" role="img" aria-label="Amostra da cor Branco gelo"></span></td><th scope="row">Branco gelo</th><td>#f2f2f2</td><td>Texto</td><td>Títulos e textos principais</td><td>16.0:1</td></tr>
+<tr><td><span class="amostra c-vermelho" role="img" aria-label="Amostra da cor Vermelho Honda"></span></td><th scope="row">Vermelho Honda</th><td>#cc0000</td><td>Primária</td><td>Botões, bordas dos títulos e menu ativo (texto claro sobre o vermelho)</td><td>5.3:1</td></tr>
+<tr><td><span class="amostra c-rosa" role="img" aria-label="Amostra da cor Rosa claro"></span></td><th scope="row">Rosa claro</th><td>#ff6b6b</td><td>Destaque</td><td>Links, datas da linha do tempo, selo e mensagens de erro</td><td>6.5:1</td></tr>
+<tr><td><span class="amostra c-cinza" role="img" aria-label="Amostra da cor Cinza claro"></span></td><th scope="row">Cinza claro</th><td>#b8b8b8</td><td>Apoio</td><td>Textos secundários, rodapé e bordas dos campos</td><td>9.0:1</td></tr>
+<tr><td><span class="amostra c-foco" role="img" aria-label="Amostra da cor Azul de foco"></span></td><th scope="row">Azul de foco</th><td>#6cb0ff</td><td>Apoio</td><td>Contorno de foco do teclado</td><td>8.8:1</td></tr>
 </tbody></table></div>
 </section>
 
 <section aria-labelledby="s-tipografia">
 <h2 id="s-tipografia">5. Tipografia</h2>
-<p><strong>Uso neste documento:</strong> os títulos desta página estão em Georgia e o restante em System UI, pelas mesmas variáveis do CSS do site. Os exemplos da tabela e os textos dos wireframes seguem as mesmas fontes.</p>
-<p>Duas famílias já instaladas na maioria dos aparelhos, o que acelera o carregamento: uma fonte com serifa nos títulos, que passa a ideia de tradição, e uma sem serifa no restante, mais legível em telas. Referência: <a href="https://www.seedprod.com/pt-br/typography-in-web-design/">tipografia no web design, da SeedProd</a>.</p>
+<p><strong>Uso neste documento:</strong> esta página usa a mesma fonte e os mesmos pesos do site, definidos no CSS pela variável <code>--fonte</code>.</p>
+<p>Foi escolhida uma única família, a fonte padrão do sistema (System UI), porque lembra o estilo limpo e moderno do site da Honda Automóveis, é muito legível em telas e não exige download, o que acelera o carregamento. A hierarquia vem dos pesos e da caixa alta, e não de fontes diferentes. Referência: <a href="https://www.seedprod.com/pt-br/typography-in-web-design/">tipografia no web design, da SeedProd</a>.</p>
 <div class="tabela"><table>
-<caption>Fontes e aplicação</caption>
-<thead><tr><th scope="col">Fonte</th><th scope="col">Onde é usada</th><th scope="col">Exemplo</th></tr></thead>
+<caption>Estilos de texto e aplicação</caption>
+<thead><tr><th scope="col">Estilo</th><th scope="col">Onde é usado</th><th scope="col">Exemplo</th></tr></thead>
 <tbody>
-<tr><th scope="row">Georgia (reserva: Times New Roman)</th><td>Títulos h1, h2 e h3 e o logotipo</td><td><p class="exemplo-titulo">Honda Civic, desde 1972</p></td></tr>
-<tr><th scope="row">System UI (fonte padrão do sistema)</th><td>Parágrafos, menu, botões e formulário</td><td><p class="exemplo-corpo">O compacto que conquistou o mundo.</p></td></tr>
+<tr><th scope="row">System UI, peso 800</th><td>Títulos h1, h2 e h3</td><td><p class="exemplo-titulo">Honda Civic, desde 1972</p></td></tr>
+<tr><th scope="row">System UI, peso 700, caixa alta</th><td>Menu, botões e selo</td><td><p class="exemplo-rotulo">Explorar o Civic</p></td></tr>
+<tr><th scope="row">System UI, peso 400</th><td>Parágrafos, formulário e rodapé</td><td><p class="exemplo-corpo">O compacto que conquistou o mundo.</p></td></tr>
 </tbody></table></div>
 </section>
 
 <section aria-labelledby="s-wireframe">
 <h2 id="s-wireframe">6. Wireframe da página inicial</h2>
-<p>À esquerda, a visão para celular, com tudo empilhado. À direita, a visão para telas grandes, em que o texto fica ao lado da ilustração e os cartões ficam lado a lado.</p>
+<p>À esquerda, a visão para celular, com tudo empilhado. À direita, a visão para telas grandes, em que o texto fica ao lado da ilustração, os cartões ficam lado a lado e o rodapé se divide em colunas.</p>
 <div class="wireframes">
-<figure><svg viewBox="0 0 220 570" role="img" aria-labelledby="tm dm"><title id="tm">Wireframe da página inicial no celular</title><desc id="dm">Seções empilhadas: cabeçalho, título, texto, ilustração, curiosidade, três cartões e rodapé.</desc><rect x="0" y="0" width="220" height="56" fill="#1b1b1b" stroke="#222"/><text x="110.0" y="32.0" text-anchor="middle" font-size="11" fill="#fff">Logo + menu</text><rect x="10" y="66" width="200" height="44" fill="#fff" stroke="#222"/><text x="110.0" y="92.0" text-anchor="middle" font-size="11" fill="#222">Título (h1)</text><rect x="10" y="116" width="200" height="44" fill="#fff" stroke="#222"/><text x="110.0" y="142.0" text-anchor="middle" font-size="11" fill="#222">Texto + botão</text><rect x="10" y="166" width="200" height="76" fill="#fff" stroke="#222"/><text x="110.0" y="208.0" text-anchor="middle" font-size="11" fill="#222">Ilustração</text><rect x="10" y="252" width="200" height="64" fill="#fff" stroke="#222"/><text x="110.0" y="288.0" text-anchor="middle" font-size="11" fill="#222">Curiosidade do dia + botão</text><rect x="10" y="326" width="200" height="24" fill="#f3f1ee" stroke="#222"/><text x="110.0" y="342.0" text-anchor="middle" font-size="11" fill="#222">Destaques (h2)</text><rect x="10" y="356" width="200" height="48" fill="#fff" stroke="#222"/><text x="110.0" y="384.0" text-anchor="middle" font-size="11" fill="#222">Cartão 1</text><rect x="10" y="412" width="200" height="48" fill="#fff" stroke="#222"/><text x="110.0" y="440.0" text-anchor="middle" font-size="11" fill="#222">Cartão 2</text><rect x="10" y="468" width="200" height="48" fill="#fff" stroke="#222"/><text x="110.0" y="496.0" text-anchor="middle" font-size="11" fill="#222">Cartão 3</text><rect x="0" y="530" width="220" height="40" fill="#1b1b1b" stroke="#222"/><text x="110.0" y="554.0" text-anchor="middle" font-size="11" fill="#fff">Rodapé</text></svg><figcaption>Celular</figcaption></figure>
-<figure><svg viewBox="0 0 520 400" role="img" aria-labelledby="td dd"><title id="td">Wireframe da página inicial em tela grande</title><desc id="dd">Cabeçalho, bloco com texto ao lado da ilustração, curiosidade, três cartões lado a lado e rodapé.</desc><rect x="0" y="0" width="520" height="44" fill="#1b1b1b" stroke="#222"/><text x="260.0" y="26.0" text-anchor="middle" font-size="11" fill="#fff">Logo + menu na mesma linha</text><rect x="10" y="54" width="240" height="120" fill="#fff" stroke="#222"/><text x="130.0" y="118.0" text-anchor="middle" font-size="11" fill="#222">Título, texto e botão</text><rect x="270" y="54" width="240" height="120" fill="#fff" stroke="#222"/><text x="390.0" y="118.0" text-anchor="middle" font-size="11" fill="#222">Ilustração</text><rect x="10" y="184" width="500" height="56" fill="#fff" stroke="#222"/><text x="260.0" y="216.0" text-anchor="middle" font-size="11" fill="#222">Curiosidade do dia + botão</text><rect x="10" y="250" width="500" height="24" fill="#f3f1ee" stroke="#222"/><text x="260.0" y="266.0" text-anchor="middle" font-size="11" fill="#222">Destaques (h2)</text><rect x="10" y="282" width="160" height="72" fill="#fff" stroke="#222"/><text x="90.0" y="322.0" text-anchor="middle" font-size="11" fill="#222">Cartão 1</text><rect x="180" y="282" width="160" height="72" fill="#fff" stroke="#222"/><text x="260.0" y="322.0" text-anchor="middle" font-size="11" fill="#222">Cartão 2</text><rect x="350" y="282" width="160" height="72" fill="#fff" stroke="#222"/><text x="430.0" y="322.0" text-anchor="middle" font-size="11" fill="#222">Cartão 3</text><rect x="0" y="364" width="520" height="36" fill="#1b1b1b" stroke="#222"/><text x="260.0" y="386.0" text-anchor="middle" font-size="11" fill="#fff">Rodapé com links</text></svg><figcaption>Tela grande</figcaption></figure>
+<figure><svg viewBox="0 0 220 640" role="img" aria-labelledby="tm dm"><title id="tm">Wireframe da página inicial no celular</title><desc id="dm">Seções empilhadas: cabeçalho, bloco de destaque, curiosidade, três cartões, dois cartões de chamada e rodapé.</desc><rect x="0" y="0" width="220" height="50" fill="#0a0a0a" stroke="#b8b8b8"/><text x="110.0" y="29.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Logo + menu</text><rect x="10" y="58" width="200" height="50" fill="#3a0000" stroke="#b8b8b8"/><text x="110.0" y="87.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Selo + título (h1)</text><rect x="10" y="112" width="200" height="40" fill="#3a0000" stroke="#b8b8b8"/><text x="110.0" y="136.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Texto</text><rect x="10" y="156" width="200" height="30" fill="#cc0000" stroke="#b8b8b8"/><text x="110.0" y="175.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Botões (2)</text><rect x="10" y="190" width="200" height="70" fill="#3a0000" stroke="#b8b8b8"/><text x="110.0" y="229.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Ilustração</text><rect x="10" y="270" width="200" height="56" fill="#171717" stroke="#b8b8b8"/><text x="110.0" y="302.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Curiosidade do dia + botão</text><rect x="10" y="336" width="200" height="22" fill="#0a0a0a" stroke="#b8b8b8"/><text x="110.0" y="351.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Destaques (h2)</text><rect x="10" y="364" width="200" height="44" fill="#171717" stroke="#b8b8b8"/><text x="110.0" y="390.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão 1</text><rect x="10" y="416" width="200" height="44" fill="#171717" stroke="#b8b8b8"/><text x="110.0" y="442.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão 2</text><rect x="10" y="468" width="200" height="44" fill="#171717" stroke="#b8b8b8"/><text x="110.0" y="494.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão 3</text><rect x="10" y="524" width="200" height="22" fill="#0a0a0a" stroke="#b8b8b8"/><text x="110.0" y="539.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Continue explorando</text><rect x="10" y="552" width="200" height="40" fill="#171717" stroke="#b8b8b8"/><text x="110.0" y="576.0" text-anchor="middle" font-size="11" fill="#f2f2f2">2 cartões com botão</text><rect x="0" y="600" width="220" height="40" fill="#171717" stroke="#b8b8b8"/><text x="110.0" y="624.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Rodapé em colunas</text></svg><figcaption>Celular</figcaption></figure>
+<figure><svg viewBox="0 0 520 520" role="img" aria-labelledby="td dd"><title id="td">Wireframe da página inicial em tela grande</title><desc id="dd">Cabeçalho, bloco de destaque com texto ao lado da ilustração, curiosidade, três cartões, dois cartões de chamada e rodapé em colunas.</desc><rect x="0" y="0" width="520" height="44" fill="#0a0a0a" stroke="#b8b8b8"/><text x="260.0" y="26.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Logo + menu na mesma linha</text><rect x="10" y="52" width="500" height="140" fill="#3a0000" stroke="#b8b8b8"/><text x="260.0" y="126.0" text-anchor="middle" font-size="11" fill="#f2f2f2"></text><rect x="20" y="62" width="230" height="120" fill="#3a0000" stroke="#b8b8b8"/><text x="135.0" y="126.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Selo, título, texto e botões</text><rect x="270" y="62" width="230" height="120" fill="#3a0000" stroke="#b8b8b8"/><text x="385.0" y="126.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Ilustração</text><rect x="10" y="202" width="500" height="50" fill="#171717" stroke="#b8b8b8"/><text x="260.0" y="231.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Curiosidade do dia + botão</text><rect x="10" y="262" width="500" height="22" fill="#0a0a0a" stroke="#b8b8b8"/><text x="260.0" y="277.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Destaques (h2)</text><rect x="10" y="290" width="160" height="70" fill="#171717" stroke="#b8b8b8"/><text x="90.0" y="329.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão 1</text><rect x="180" y="290" width="160" height="70" fill="#171717" stroke="#b8b8b8"/><text x="260.0" y="329.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão 2</text><rect x="350" y="290" width="160" height="70" fill="#171717" stroke="#b8b8b8"/><text x="430.0" y="329.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão 3</text><rect x="10" y="370" width="500" height="22" fill="#0a0a0a" stroke="#b8b8b8"/><text x="260.0" y="385.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Continue explorando</text><rect x="10" y="398" width="245" height="46" fill="#171717" stroke="#b8b8b8"/><text x="132.5" y="425.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão</text><rect x="265" y="398" width="245" height="46" fill="#171717" stroke="#b8b8b8"/><text x="387.5" y="425.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Cartão</text><rect x="0" y="456" width="520" height="64" fill="#171717" stroke="#b8b8b8"/><text x="260.0" y="492.0" text-anchor="middle" font-size="11" fill="#f2f2f2">Rodapé em colunas</text></svg><figcaption>Tela grande</figcaption></figure>
 </div>
 </section>
 
@@ -108,8 +110,12 @@
 </section>
 </main>
 <footer>
-<p>© 2026 Clássicos Honda. Projeto educacional sem fins comerciais. Honda é marca de seus respectivos proprietários.</p>
-<p><a href="referencias.html">Referências</a> · <a href="planejamentodosite.html">Planejamento do site</a></p>
+<div class="rodape">
+<div><h2>Navegue</h2><ul><li><a href="index.html">Início</a></li><li><a href="civic.html">O Civic</a></li><li><a href="historia.html">História</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+<div><h2>Projeto</h2><ul><li><a href="referencias.html">Referências</a></li><li><a href="planejamentodosite.html">Planejamento do site</a></li></ul></div>
+<div><h2>Sobre</h2><p>Projeto educacional sobre a história da Honda e do Civic, sem fins comerciais.</p></div>
+</div>
+<p class="copia">© 2026 Clássicos Honda. Honda é marca de seus respectivos proprietários.</p>
 </footer>
 <script src="../script/script.js" defer></script>
 </body>
